@@ -1,0 +1,30 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,4200.00,Salário de janeiro,salario
+2,2026-01-09,CLI002,debito,1275.40,Aluguel,moradia
+3,2026-01-14,CLI003,debito,abc,Valor corrompido,compra
+4,2026-01-21,CLI004,credito,860.00,Serviço de fotografia,servico
+5,2026-01-29,CLI001,debito,348.60,"Mercado, padaria e feira",compra
+6,2026-02-04,CLI003,credito,12500.00,Venda de equipamento,transferencia
+7,2026-02-08,CLI004,debito,2440.00,Compra de lentes,compra
+8,2026-02-16,,credito,930.00,Cliente ausente,transferencia
+9,2026-02-18,CLI002,credito,3200.00,Salário de fevereiro,salario
+10,2026-02-26,CLI001,debito,568.35,Material escolar,educacao
+11,2026-03-02,CLI002,debito,10000.00,Entrada de veículo,transferencia
+12,2026-03-05,CLI001,credito,4200.00,Salário de março,salario
+13,2026-03-12,CLI002,credito,2850.75,Comissão de vendas,servico
+14,2026-03-24,CLI003,debito,420.75,Oficina mecânica,transporte
+15,2026-04-31,CLI004,debito,175.00,Data inexistente,conta
+16,2026-04-07,CLI004,credito,5800.00,Cobertura de evento,servico
+17,2026-04-10,CLI001,debito,1820.00,Aluguel,moradia
+18,2026-04-16,CLI002,debito,319.90,Curso de idiomas,educacao
+19,2026-04-28,CLI003,credito,900.00,Reembolso,transferencia
+20,2026-05-04,CLI002,credito,3200.00,Salário de maio,salario
+21,2026-05-09,CLI003,debito,11200.50,Pagamento a fornecedor,transferencia
+22,2026-05-14,CLI001,estorno,130.00,Tipo desconhecido,compra
+23,2026-05-18,CLI004,credito,2300.00,Ensaio fotográfico,servico
+24,2026-05-27,CLI001,debito,159.50,Energia elétrica,conta
+25,2026-06-02,CLI001,credito,4200.00,Salário de junho,salario
+26,2026-06-08,CLI003,debito,750.25,Seguro de equipamento,seguro
+X,2026-06-11,CLI002,debito,88.00,Identificador inválido,compra
+28,2026-06-19,CLI004,debito,469.75,Manutenção de câmera,servico
+29,2026-06-30,CLI002,credito,1520.00,Adiantamento,salario
