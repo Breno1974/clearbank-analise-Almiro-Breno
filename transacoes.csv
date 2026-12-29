@@ -28,3 +28,6 @@ id,data,cliente_id,tipo,valor,descricao,categoria
 X,2026-06-11,CLI002,debito,88.00,Identificador inválido,compra
 28,2026-06-19,CLI004,debito,469.75,Manutenção de câmera,servico
 29,2026-06-30,CLI002,credito,1520.00,Adiantamento,salario
+29,2026-06-30,CLI002,credito,1520.00,Adiantamento,salario
+30,2026-06-30,CLI003,debito,0.00,Tarifa zerada,conta
+31,2026-06-30,CLI004,debito,-45.90,Valor negativo,compra

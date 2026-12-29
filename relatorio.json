@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-28",
+  "gerado_em": "2026-12-29",
   "total_transacoes_validas": 24,
-  "total_transacoes_invalidas": 5,
+  "total_transacoes_invalidas": 8,
   "resumo_mensal": {
     "2026-01": {
       "quantidade": 4,
@@ -62,8 +62,8 @@
     "inicio": "2026-01-05",
     "fim": "2026-06-30",
     "duracao_dias": 176,
-    "dias_desde_mais_antiga": 357,
-    "dias_desde_mais_recente": 181
+    "dias_desde_mais_antiga": 358,
+    "dias_desde_mais_recente": 182
   },
   "transacoes_suspeitas": [
     {
